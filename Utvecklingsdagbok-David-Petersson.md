@@ -1,0 +1,1 @@
+### 2018-04-20 Lyckades komma på min idé och skrev planeringen. Har gjort skisserna för webbsidan, men har inte snackat med min studybuddy ännu. 
