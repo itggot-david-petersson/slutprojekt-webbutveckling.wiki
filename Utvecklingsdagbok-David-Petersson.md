@@ -13,3 +13,5 @@ Har gjort en tillfällig header och ett gridsystem som passar än så länge, ok
 ### 2018-05-25
 
 Blivit klar med header och footer samt fixat index sidan för desktop vyn, skall göra resten senare idag.
+
+Blev till sist klar med webbsidan, och har numera även gjort en film samt ett photoshop projekt vilket bara lämnar självbedömningen kvar. 
