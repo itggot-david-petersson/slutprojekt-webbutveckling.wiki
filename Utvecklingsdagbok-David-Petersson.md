@@ -9,3 +9,7 @@ Blev klar med skisserna igen då jag tappade bort dem sist, skapade filerna och 
 ### 2018-05-04
 
 Har gjort en tillfällig header och ett gridsystem som passar än så länge, oklart om jag skall göra om det eller inte. 
+
+### 2018-05-25
+
+Blivit klar med header och footer samt fixat index sidan för desktop vyn, skall göra resten senare idag.
